@@ -158,6 +158,18 @@ On her way to the last lesson, Lola overheard the alarm clock sound. Seriously, 
 
  Spring bot gave Lola a deadly stare, so deadly that Lola felt like she was stuck to the spot. Then Lola had a flash back about her life, it felt half horrible and half good. The flash back showed Lola every moment of her life, but in reverse, first it showed her under the tree with spring bot staring at her, then it showed the trouble Lola had gotten into on the school bus, and then it started to speed up, the flash back showed every moment of that day, and every time Lola had seen spring bot, the memory was there, but Lola realized that it only showed her the things that had happened with spring bot, and no other memories about her life. 
 
- “I don’t get it” Lola said, “Why me?”, “You just tried to hurt my mum, but how come you aren’t trying to hurt me?”, “All you do is follow me around, I just don’t get it”.  
+ “I don’t get it” Lola said, “Why me?”, “You just tried to hurt my mum, but how come you aren’t trying to hurt me?”, “All you do is follow me around, I just don’t get it”. Lola spat, and what was supposed to be spit, ended up being blood. “What did you do!” Lola yelled, “I haven't hurt myself so I shouldn’t be bleeding!”. Spring bot gave a large cackle, and stared at Lola so hard she thought she would turn into sand. “I’ll give you a 10-minute head start” bellowed Spring bot, and for what seemed like the hundredth time today, Lola ran. 
 
-More coming soon.
+ Lola didn’t think about how Spring bot could talk, all she thought about was running as fast as she could go. 
+
+ Just as she reached her house Lola gave a sigh of relief, she wasn’t being followed, she was safe, at least for now. 
+
+ Lola woke in the middle of the night, Lola couldn’t sleep, no matter how hard she tried. Lola started to think about Spring bot. “How could he talk, he is an animatronic, and animatronics can’t talk”, “But can they”, Lola pushed this last remark out of her mind. Surely, she was right, animatronics can’t talk, It took her minutes to try to figure out, “Maybe it used to be friendly, maybe the creator put a voice box for talking.” she said thoughtfully. Then a horrible thought sparked to her brain “What if spring bot killed somebody and had their voice box.” She said in a scared voice, “Thats why it sounded so realistic,”, then she concluded her thoughts. 
+
+All of a sudden, she woke up to this strange dark place it was like a bomb shelter, “what is this place and why am I here” she said as the room echoed, the echo was that loud she jumped as if someone was talking to her. At that moment she heard something a sound that was so quiet she could only hear with the echo it took her awhile to realize, “Who is there” she said looking into the direction of the voice she saw it was just a speaker, the voice sounded like a 30-year-old man, all of a sudden she had a thought “is it you Alex Bennet” she said in a frighted voice, as she was speaking, she heard a knock on the door of the shelter “whos their” she said even more scared than before it all went quiet, “How could you guess my name, also I have some famous robots to you wanting a autograph” Alex Bennet said, “Better sign them” Alex Bennet said in a deep voice, Lola was crying at this moment because she didn’t understand fully, then she heard something above her like something was about to drop on the shelter “ what is the thing dropping on me” she said trying to get word out of the speaker, “Well it wouldn’t be a shelter if nothing landed on you” Alex Bennet said in the most darkest voice ever, and then everything went black. 
+
+ 
+
+“Lola, Honey” A voice said like sounded like her mum, she jumped up in excitement but soon realized it wasn’t her mum it was Alex bennet, “I thought I heard my mum” said Lola staring at the man staring at her, “Since you didn’t sign my robots an autograph I thought I could bring them in here” said Alex bennet, The robots jumped at her with pictures of her with her mum, Lola screamed and her screaming turned into a silence. 
+
+The Mysterious Alarm clock. 
